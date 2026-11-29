@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx prisma generate
+      - run: npx playwright install --with-deps chromium
+      - name: Test database
+        run: docker compose --profile test up --build -d --wait
+      - name: Types, build, lint, format, API/component/browser tests
+        run: npm run check
+      - name: Logs on failure
+        if: failure()
+        run: docker compose --profile test logs --tail=200

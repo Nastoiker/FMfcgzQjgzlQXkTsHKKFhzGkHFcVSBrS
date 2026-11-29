@@ -1,4 +1,5 @@
 Аналитика
+[![CI](https://github.com/Nastoiker/FMfcgzQjgzlQXkTsHKKFhzGkHFcVSBrS/actions/workflows/ci.yml/badge.svg)](https://github.com/Nastoiker/FMfcgzQjgzlQXkTsHKKFhzGkHFcVSBrS/actions/workflows/ci.yml)
 
 Кабинет показывает просмотры карточек филиалов, переходы на сайт, звонки, построенные маршруты, средний рейтинг и число отзывов. Клиент сравнивает свои филиалы, обрабатывает отзывы и выгружает статистику в CSV. Администратор может выбрать любую компанию и загрузить показатели из учебного HTTP-источника.
 
@@ -13,7 +14,7 @@
 Для запуска нужны Git, Docker с Compose v2 и GNU Make. Склонируйте проект и запустите его из корня репозитория.
 
 ```sh
-git clone https://github.com/Nastoiker/geo-atlas.git
+git clone https://github.com/Nastoiker/FMfcgzQjgzlQXkTsHKKFhzGkHFcVSBrS.git geo-atlas
 cd geo-atlas
 make
 ```
