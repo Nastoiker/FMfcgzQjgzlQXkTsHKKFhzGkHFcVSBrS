@@ -1,4 +1,4 @@
-Аналитика
+# Geo Atlas — аналитический кабинет для сети филиалов
 
 [![CI](https://github.com/Nastoiker/FMfcgzQjgzlQXkTsHKKFhzGkHFcVSBrS/actions/workflows/ci.yml/badge.svg)](https://github.com/Nastoiker/FMfcgzQjgzlQXkTsHKKFhzGkHFcVSBrS/actions/workflows/ci.yml)
 
